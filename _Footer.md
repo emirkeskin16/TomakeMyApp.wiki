@@ -1,3 +1,3 @@
 
 ***
-Designed be Emir Can KESKİN
+Designed by Emir Can KESKİN
